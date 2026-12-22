@@ -1,0 +1,184 @@
+:root {
+  --bg: #f4f6f9;
+  --card: #ffffff;
+  --text: #14181f;
+  --muted: #5c6675;
+  --border: #d8dee8;
+  --primary: #0f62fe;
+  --primary-hover: #0353e9;
+  --accent-bg: #edf4ff;
+  --warn: #b26a00;
+  --danger: #c62828;
+  --success: #1b5e20;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.page {
+  display: none;
+  max-width: 520px;
+  margin: 0 auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+p {
+  margin: 10px 0;
+  color: var(--muted);
+}
+
+p strong {
+  color: var(--text);
+}
+
+.row {
+  margin: 14px 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+input:not([type="range"]):not([type="checkbox"]),
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  color: var(--text);
+  background: #fff;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid rgba(15, 98, 254, 0.22);
+  border-color: var(--primary);
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+  accent-color: var(--primary);
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button {
+  padding: 10px 16px;
+  margin-right: 8px;
+  margin-top: 6px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+button:hover {
+  background: #f2f5f9;
+}
+
+#submitBtn,
+button[onclick^="goPage"],
+button[onclick^="verifyOTP"],
+button[onclick^="savePIN"] {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+#submitBtn:hover,
+button[onclick^="goPage"]:hover,
+button[onclick^="verifyOTP"]:hover,
+button[onclick^="savePIN"]:hover {
+  background: var(--primary-hover);
+}
+
+.net-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+  padding: 10px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.net-btn.selected {
+  border-color: var(--primary);
+  background: var(--accent-bg);
+  color: var(--primary);
+}
+
+#networkChosen {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+#otpCountdown {
+  color: var(--warn);
+  font-variant-numeric: tabular-nums;
+}
+
+#inquiryResult,
+#otpResult,
+#pinResult {
+  min-height: 20px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+#successPage h2 {
+  color: var(--success);
+}
+
+#reqOtpStatus,
+#valStatus {
+  color: var(--warn);
+  font-weight: 600;
+}
